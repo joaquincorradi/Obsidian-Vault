@@ -1,7 +1,5 @@
 **Definiciones**
 - Integral definida
-	- Suma de Riemann
-	- Propiedades (clase 7)
 	- Cambio total o cambio neto
 	- Cálculo de área
 	- Área entre curvas
