@@ -1,9 +1,7 @@
 **Definiciones**
 - Integral definida
 	- Cálculo de área
-	- Área entre curvas
 	- Longitud de un arco
-- ¿Para que sirven las integrales y que relación tienen con el área bajo la curva?
 - Valor promedio de una función
 - Integral impropia
 	- Tipo 1
