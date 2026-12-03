@@ -3,8 +3,6 @@
 	- Cálculo de área
 	- Área entre curvas
 	- Longitud de un arco
-- Integral indefinida
-- Método por sustitución
 - ¿Para que sirven las integrales y que relación tienen con el área bajo la curva?
 - Valor promedio de una función
 - Integral impropia
