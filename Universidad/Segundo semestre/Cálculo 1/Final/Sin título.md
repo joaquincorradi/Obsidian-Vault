@@ -1,3 +1,3 @@
-1. El límite de la suma $\sum_{i=1}^n f(x_{i}^\ast) \cdot \Delta x$ para $f$ definida en $[a,b]$ se llama una ___ y se simboliza por medio de ___.
-2. Si $f$ es continua y $f(x)\geqslant 0$ para toda $x\in [a,b]$, entonces $\int_{a}^b f(x)\,dx$ ___.
-3.  Una integral indefinida representa una ___ 
+1. El límite de la suma $\sum_{i=1}^n f(x_{i}^\ast) \cdot \Delta x$ para $f$ definida en $[a,b]$ se llama una <u>integral definida</u> y se simboliza por medio de $\int_a^b f(x)\,dx$.
+2. Si $f$ es continua y $f(x)\geqslant 0$ para toda $x\in [a,b]$, entonces $\int_{a}^b f(x)\,dx$ <u>representa el área comprendida entre la gráfica de</u> $f$, <u>el eje</u> $x$ <u>y las rectas</u> $x=a$, $x=b$.
+3.  Una integral indefinida representa una <u>familia</u> de <u>primitivas</u> y su resultado incluye siempre una <u>constante</u> de integración.
