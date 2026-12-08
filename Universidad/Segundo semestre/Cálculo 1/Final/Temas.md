@@ -1,7 +1,4 @@
 **Definiciones**
-- Sucesión
-	- Convergente
-	- Divergente
 - Serie
 	- Serie de potencias
 	- Serie de Taylor
