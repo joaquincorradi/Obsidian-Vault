@@ -13,4 +13,7 @@ $$
 \boxed{\int [f(x)\cdot g'(x)+g(x)\cdot f'(x)]\,dx=f(x)\cdot g(x)+C}
 $$
 2. La integración de funciones racionales por el método de fracciones parciales (caso 1) requiere que el denominador se pueda descomponer en un producto de factores lineales y cuadráticos irreductibles: ==🔴FALSO==. En el caso 1, el denominador debe poder descomponerse en un producto de **factores lineales distintos**, es decir, factores de primer grado sin repetir.
-3. La longitud de arco de una curva $y=f(x)$ con $f$ continua y derivable $[a,b]$, se puede calcular de la siguiente manera $S=\int_{a}^b \sqrt{ f'(x) }\,dx$.
+3. La longitud de arco de una curva $y=f(x)$ con $f$ continua y derivable $[a,b]$, se puede calcular de la siguiente manera $S=\int_{a}^b \sqrt{ f'(x) }\,dx$: ==🔴FALSO==. La fórmula de longitud de arco es:
+	$$
+\boxed{S=\int_a^b\sqrt{1+[f'(x)]^2}\,dx}
+$$
